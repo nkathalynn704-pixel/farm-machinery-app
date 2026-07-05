@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "Farm Machinery Guide",
+    "slug": "farm-machinery-guide",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#2d5a27"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "We need camera access so you can photograph your farm machinery.",
+        "NSPhotoLibraryUsageDescription": "We need photo library access so you can choose an existing photo."
+      }
+    },
+    "android": {
+      "permissions": ["CAMERA", "READ_EXTERNAL_STORAGE"],
+      "package": "com.example.farmmachineryguide"
+    }
+  }
+}
